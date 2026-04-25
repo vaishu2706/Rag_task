@@ -9,7 +9,7 @@ class Config:
 
     OPENROUTER_API_KEY: str = os.getenv("OPENROUTER_API_KEY", "")
     OPENROUTER_BASE_URL: str = os.getenv("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1")
-    CHAT_MODEL: str = os.getenv("CHAT_MODEL")
+    CHAT_MODEL: str = os.getenv("CHAT_MODEL", "openai/gpt-4o-mini")
 
     MAX_FILE_SIZE_BYTES: int = int(os.getenv("MAX_FILE_SIZE_MB", 20)) * 1024 * 1024
     CHUNK_SIZE: int = int(os.getenv("CHUNK_SIZE", 500))  # max word ceiling per semantic chunk
